@@ -1,5 +1,7 @@
 # Sales Register Cleaner
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Paste a sales-register CSV (invoice no, date, party, taxable value, GST). Normalises, finds duplicate rows, flags missing fields and inconsistent dates, checks taxable + GST against the total, and outputs a cleaned CSV + issues report.
 
 ## Run
